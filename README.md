@@ -9,7 +9,7 @@
 
 ## 2. Условие задачи
 
-![Условие задачи](sourse/lab10_.png)
+![Условие задачи](source/lab10.png)
 
 ---
 
@@ -17,27 +17,22 @@
 
 * **Блок-схема Main:**
   <p align="center">
-  <img src="sourse/10_main.svg" alt="Main:" width="400">
+  <img src="source/10_main.svg" alt="Main:" width="400">
 </p>
 
-* **Блок-схема def_1:**
+* **Блок-схема area_triangle:**
   <p align="center">
-  <img src="sourse/10_area_tringle.svg" alt="area_tringle:" width="400">
+  <img src="source/10_area_tringle.svg" alt="area_tringle:" width="400">
 </p>
   
-* **Блок-схема def_2:**
+* **Блок-схема opr:**
  <p align="center">
-  <img src="sourse/10_opr.svg" alt="opr:" width="400">
+  <img src="source/10_opr.svg" alt="opr:" width="400">
 </p>
   
-* **Блок-схема def_3:**
+* **Блок-схема draw_triangle:**
  <p align="center">
-  <img src="sourse/Lab9_def3.drawio.svg" alt="def_3:" width="400">
-</p>
-  
-* **Блок-схема def_4:**
- <p align="center">
-  <img src="sourse/Lab9_def4.drawio.svg" alt="def_4:" width="400">
+  <img src="source/Lab9_def4.drawio.svg" alt="def_4:" width="400">
 </p>
 
 ---
