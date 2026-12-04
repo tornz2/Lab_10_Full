@@ -22,7 +22,7 @@
 
 * **Блок-схема area_triangle:**
   <p align="center">
-  <img src="source/10_area_tringle.svg" alt="area_tringle:" width="400">
+  <img src="source/10_area_triangle.svg" alt="area_tringle:" width="400">
 </p>
   
 * **Блок-схема opr:**
